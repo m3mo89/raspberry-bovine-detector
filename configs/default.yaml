@@ -1,0 +1,11 @@
+source: csi
+model: yolo26n
+backend: ncnn
+imgsz: 416
+width: 1280
+height: 720
+fps: 15
+queue_size: 2
+policy: oldest
+conf: 0.4
+threads: 4

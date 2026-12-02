@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, cite it using this metadata."
+title: "Raspberry Bovine Detector"
+version: 0.1.0
+authors:
+  - family-names: Tinoco Ramos
+    given-names: Guillermo
+license: AGPL-3.0-only

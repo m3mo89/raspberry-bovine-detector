@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+outputs/
+models/*
+!models/README.md
+datasets/*
+!datasets/README.md
+runs/
+*.pt
+*.onnx
+*.mp4
+.DS_Store

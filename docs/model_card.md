@@ -1,0 +1,2 @@
+# Model Card
+Modelo inicial YOLO26n COCO, línea base YOLO11n; pesos externos de Ultralytics. Finalidad: detectar bovinos por cuadro. No identifica estro, monta ni identidades. Rendimiento de COCO no extrapolable a cámaras cenitales ni infrarrojo. Registrar versión, hash, dataset, resolución, backend, hiperparámetros y resultados por perspectiva tras entrenamiento. Licenciamiento AGPL/Enterprise según distribución.

@@ -1,0 +1,13 @@
+seed: 42
+repetitions: 30
+output: outputs/benchmark
+base:
+  source: video
+  input: videos/cattle.mp4
+  warmup: 5
+  imgsz: 416
+  backend: ncnn
+  perspective: lateral
+treatments:
+  - model: yolo26n
+  - model: yolo11n

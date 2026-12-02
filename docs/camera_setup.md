@@ -1,0 +1,3 @@
+# Cámaras y diagnóstico
+
+Con Pi apagada, conectar cinta CSI compatible con el conector de 22 pines de Pi 5 y el conector del módulo. Revisar orientación según fabricante. Encender y ejecutar `rpicam-hello --list-cameras`. OV5647 de terceros puede requerir overlay específico documentado por su fabricante. Camera Module 3 permite autofocus según configuración del driver; esta versión usa controles por defecto. CSI RGB888 en Picamera2 corresponde a orden de bytes BGR utilizado por OpenCV. Validar con objeto de color conocido. Para USB, usar índice o `/dev/videoN`. En macOS autorizar acceso a cámara. Para SSH utilizar `--headless`.
